@@ -3,7 +3,29 @@
 
 # 👋 Hi, I'm Payal Singh
 
-### DevOps Engineer | Azure Cloud | Terraform | DevSecOps
+### 🚀 DevOps Engineer | Azure Cloud | Terraform | DevSecOps
+
+**Building • Automating • Securing • Scaling**
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Cloud+Infrastructure+%26+Automation;Infrastructure+as+Code+with+Terraform;Azure+DevOps+%7C+CI%2FCD+%7C+DevSecOps;Exploring+AI-driven+Cloud+Operations" />
+
+<br/>
+
+<a href="https://github.com/PayalSingh2001">
+<img src="https://img.shields.io/badge/GitHub-PayalSingh2001-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/payal-singh-devops/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=PayalSingh2001&label=PROFILE+VIEWS&color=0e75b6&style=flat-square"/>
+
+</div>
+
+---
+
+## 👩‍💻 About Me
 
 I am a DevOps Engineer focused on cloud infrastructure, automation, Infrastructure as Code and secure deployment practices.
 
@@ -18,8 +40,6 @@ I enjoy working with cloud technologies, automating infrastructure and building 
 
 **Building reliable infrastructure. Automating with purpose. Securing every deployment.**
 
-</div>
-
 ---
 
 ## ⚡ Technical Expertise
@@ -28,17 +48,11 @@ I enjoy working with cloud technologies, automating infrastructure and building 
 
 <img src="https://skillicons.dev/icons?i=azure" />
 
-- Microsoft Azure
-- Azure Virtual Machines
-- Azure Virtual Networks
-- Azure Storage
-- Azure Monitor
-
 ### 🏗️ Infrastructure as Code
 
 <img src="https://skillicons.dev/icons?i=terraform" />
 
-- Terraform
+- Terraform Providers, Resources and Data Sources
 - Terraform Modules and Workspaces
 - Remote State Management
 - Infrastructure Provisioning and Automation
@@ -52,15 +66,15 @@ I enjoy working with cloud technologies, automating infrastructure and building 
 - CI/CD Pipeline Concepts
 - Branching and Pull Request Workflows
 
-### 🐳 Containers & Containerization
+### 🐳 Containers
 
 <img src="https://skillicons.dev/icons?i=docker" />
 
-- Docker
-- Container Images and Containers
-- Containerization Fundamentals
+- Docker Fundamentals
+- Containerization Concepts
+- Container Image and Container Management
 
-### 🐧 Operating Systems
+### 🐧 Operating Systems & Scripting
 
 <img src="https://skillicons.dev/icons?i=linux,bash" />
 
@@ -105,12 +119,14 @@ I enjoy working with cloud technologies, automating infrastructure and building 
 
 | Project | Description |
 |---|---|
-| Azure Infrastructure with Terraform | Azure resource provisioning using Terraform |
+| Azure Infrastructure with Terraform | Automated Azure resource provisioning |
 | Azure Landing Zone | Cloud architecture, governance and security |
 | Terraform Remote State | State management using Azure Storage |
 | Azure VM Deployment | Infrastructure and networking automation |
-| Azure DevOps CI/CD | Infrastructure deployment pipeline practice |
-| DevSecOps Practices | Infrastructure security and validation |
+| Azure DevOps CI/CD | Infrastructure deployment pipelines |
+| DevSecOps Automation | Infrastructure security practices |
+
+*Explore my repositories for hands-on projects and implementations.*
 
 ---
 
@@ -118,13 +134,13 @@ I enjoy working with cloud technologies, automating infrastructure and building 
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=PayalSingh2001&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=PayalSingh2001&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PayalSingh2001&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PayalSingh2001&layout=compact&theme=tokyonight&hide_border=true"/>
 
 <br/><br/>
 
-<img width="65%" src="https://streak-stats.demolab.com/?user=PayalSingh2001&theme=tokyonight&hide_border=true" />
+<img width="65%" src="https://streak-stats.demolab.com/?user=PayalSingh2001&theme=tokyonight&hide_border=true"/>
 
 </div>
 
@@ -134,7 +150,7 @@ I enjoy working with cloud technologies, automating infrastructure and building 
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PayalSingh2001&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=PayalSingh2001&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 
 </div>
 
@@ -145,16 +161,16 @@ I enjoy working with cloud technologies, automating infrastructure and building 
 <div align="center">
 
 <a href="https://github.com/PayalSingh2001">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
 </a>
 
 <a href="https://www.linkedin.com/in/payal-singh-devops/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
 <br/><br/>
 
-**BUILD | AUTOMATE | SECURE | INNOVATE**
+### 💙 BUILD | AUTOMATE | SECURE | INNOVATE
 
 *Thanks for visiting my GitHub profile!*
 
