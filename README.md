@@ -119,14 +119,15 @@ My focus is on building scalable, reliable and secure cloud infrastructure.
 
 ---
 
+
+
+
 ## 🌱 Currently Exploring
 
-- 🐳 Docker & Containerization
-- ☸️ Kubernetes & AKS
-- 🔐 DevSecOps Implementation
-- 🛡️ Terraform Security Scanning
-- ⚙️ Advanced CI/CD Automation
-- ☁️ Cloud Security Architecture
+- ☸️ Kubernetes & Cloud-Native Technologies
+- 🤖 Artificial Intelligence and its applications in Cloud & DevOps
+- ☁️ AI-driven Cloud Operations and Intelligent Automation
+
 
 ---
 
