@@ -1,6 +1,8 @@
 <div align="center">
-  <img src="github-banner.png" width="100%" alt="Payal Singh - DevOps Engineer"/>
+  <img src="GitHub.png" width="100%" alt="Payal Singh - DevOps Engineer"/>
 </div>
+
+
 
 <br/>
 <div align="center">
